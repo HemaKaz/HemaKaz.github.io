@@ -37,7 +37,7 @@ Beyond research, I enjoy traveling to explore different cultures, playing variou
 
 <div class='paper-box'><div class='paper-box-image'><div>
   <div class="badge">ICLR 2027</div>
-  <img src="https://arxiv.org/html/2612.29124v1/overview-crop.png" alt="Overview of SWELSP (Figure 2)" width="100%" style="padding-top: 2em">
+  <img src='{{ "/images/swelsp-figure1.png" | relative_url }}' alt="SWELSP Figure 1 compares token use for text-based and symbol-indexed code navigation" width="100%" style="padding-top: 2em">
 </div></div>
 <div class='paper-box-text' markdown="1">
 
