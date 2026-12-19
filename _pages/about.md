@@ -35,18 +35,19 @@ Beyond research, I enjoy traveling to explore different cultures, playing variou
 
 # 📝 Publications 
 
-{% assign swelsp_overview = "https://arxiv.org/html/2612.29124v1/overview-crop.png" %}
 <div class='paper-box'><div class='paper-box-image'><div>
   <div class="badge">ICLR 2027</div>
-  <a href="{{ swelsp_overview }}"><img src="{{ swelsp_overview }}" alt="Overview of SWELSP (Figure 2)" width="100%" style="padding-top: 2em"></a>
+  <img src="https://arxiv.org/html/2612.29124v1/overview-crop.png" alt="Overview of SWELSP (Figure 2)" width="100%" style="padding-top: 2em">
 </div></div>
 <div class='paper-box-text' markdown="1">
 
-[SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents](https://arxiv.org/html/2612.29124v1)
+SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents
 
 Gwihwan Go, **Yujue Wang**, Chijin Zhou, Quan Zhang, Zhenpeng Chen, Yu Jiang
 
-International Conference on Learning Representations ([ICLR](https://openreview.net/forum?id=fptX8hpejo)), 2027
+International Conference on Learning Representations (ICLR), 2027
+
+CCF-A
 </div>
 </div>
 
