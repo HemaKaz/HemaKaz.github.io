@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 -30 760 430"
+     font-family="Arial, Helvetica, sans-serif" fill="#1d304c" role="img" aria-labelledby="title description">
+  <title id="title">SWELSP API cost savings</title>
+  <desc id="description">Estimated API cost reductions relative to each baseline agent, from Tables 1 and 2 of arXiv:2612.29124v1.</desc>
+  <rect y="-30" width="760" height="430" fill="#fff"/>
+  <text x="718" y="40" text-anchor="end" font-size="36" font-weight="bold">API cost savings</text>
+  <g font-size="26">
+    <rect x="42" y="87" width="26" height="20" rx="3" fill="#3568bd"/>
+    <text x="80" y="106">SWE-bench Multilingual</text>
+    <rect x="490" y="87" width="26" height="20" rx="3" fill="#138477"/>
+    <text x="528" y="106">SWE-QA</text>
+  </g>
+  <!-- Bar lengths use a common scale of 14 units per percentage point. -->
+  <path stroke="#dce3ed" stroke-width="2" d="M202 128v250 M342 128v250 M482 128v250 M622 128v250"/>
+  <g font-size="28" text-anchor="end">
+    <text x="179" y="174">V4-Flash</text>
+    <text x="179" y="262">V4-Pro</text>
+    <text x="179" y="350">GPT-5.5</text>
+  </g>
+  <g fill="#3568bd">
+    <rect x="202" y="135" width="298.2" height="26"/>
+    <rect x="202" y="223" width="261.8" height="26"/>
+    <rect x="202" y="311" width="141.4" height="26"/>
+  </g>
+  <g fill="#138477">
+    <rect x="202" y="168" width="414.4" height="26"/>
+    <rect x="202" y="256" width="282.8" height="26"/>
+    <rect x="202" y="344" width="277.2" height="26"/>
+  </g>
+  <g font-size="26" font-weight="bold">
+    <text x="512" y="157">21.3%</text>
+    <text x="628" y="190">29.6%</text>
+    <text x="476" y="245">18.7%</text>
+    <text x="497" y="278">20.2%</text>
+    <text x="355" y="333">10.1%</text>
+    <text x="491" y="366">19.8%</text>
+  </g>
+</svg>

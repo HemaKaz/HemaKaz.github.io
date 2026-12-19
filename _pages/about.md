@@ -48,6 +48,19 @@ CCF-A
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='{{ "/images/swelsp.svg" | relative_url }}' alt="SWELSP reduces API costs by 10.1–21.3% on SWE-bench Multilingual and 19.8–29.6% on SWE-QA." width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents](https://arxiv.org/html/2612.29124v1)
+
+Gwihwan Go, **Yujue Wang**, Chijin Zhou, Quan Zhang, Zhenpeng Chen<sup>✉</sup>, Yu Jiang
+
+International Conference on Learning Representations (ICLR), 2027
+
+<sup>✉</sup> Corresponding author · [Code](https://github.com/THU-WingTecher/swelsp)
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">FSE 2026</div><img src='images/image.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
