@@ -35,6 +35,21 @@ Beyond research, I enjoy traveling to explore different cultures, playing variou
 
 # 📝 Publications 
 
+{% assign swelsp_overview = "https://arxiv.org/html/2612.29124v1/overview-crop.png" %}
+<div class='paper-box'><div class='paper-box-image'><div>
+  <div class="badge">ICLR 2027</div>
+  <a href="{{ swelsp_overview }}"><img src="{{ swelsp_overview }}" alt="Overview of SWELSP (Figure 2)" width="100%" style="padding-top: 2em"></a>
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+[SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents](https://arxiv.org/html/2612.29124v1)
+
+Gwihwan Go, **Yujue Wang**, Chijin Zhou, Quan Zhang, Zhenpeng Chen, Yu Jiang
+
+International Conference on Learning Representations ([ICLR](https://openreview.net/forum?id=fptX8hpejo)), 2027
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge"><span class="venue-abbr">S&amp;P</span> 2027</div><img src='{{ "/images/seed.png" | relative_url }}' alt="Overview of SEED: exploration triggering, exploratory parallel decoding, and early decoding convergence" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -45,19 +60,6 @@ SEED: Eliciting Internal Safety for Jailbreak Defense in Large Reasoning Models 
 IEEE Symposium on Security and Privacy (<span class="venue-abbr">S&amp;P</span>), 2027
 
 CCF-A
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='{{ "/images/swelsp.svg" | relative_url }}' alt="SWELSP reduces API costs by 10.1–21.3% on SWE-bench Multilingual and 19.8–29.6% on SWE-QA." width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents](https://arxiv.org/html/2612.29124v1)
-
-Gwihwan Go, **Yujue Wang**, Chijin Zhou, Quan Zhang, Zhenpeng Chen<sup>✉</sup>, Yu Jiang
-
-International Conference on Learning Representations (ICLR), 2027
-
-<sup>✉</sup> Corresponding author · [Code](https://github.com/THU-WingTecher/swelsp)
 </div>
 </div>
 
